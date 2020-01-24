@@ -1,0 +1,1 @@
+![](https://gitlab.com/schmark97/catering_company-ubbse2018/-/wikis/uploads/b7298a3a494df29185c7cb5ce90e2698/lab1.png)
